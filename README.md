@@ -2,7 +2,7 @@
 
 This program recognises people on a webcam from a few reference photos, without training a model.
 
-I built it during my 2024 internship.
+I built it in June 2024, during my internship at the Digital Research Center of Sfax (CRNS), while testing face recognition methods for a home surveillance system.
 
 ## How it works
 
