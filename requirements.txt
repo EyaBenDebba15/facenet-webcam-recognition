@@ -1,0 +1,5 @@
+keras-facenet
+numpy
+opencv-python<5
+pytest
+tensorflow
